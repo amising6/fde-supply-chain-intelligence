@@ -1,0 +1,60 @@
+{
+  "mode": "ollama",
+  "cases": 4,
+  "proposal_correct": 1,
+  "final_correct": 2,
+  "rows": [
+    {
+      "order_id": "ORD-001",
+      "correct": false,
+      "accepted": false,
+      "final_correct": false,
+      "telemetry": {
+        "mode": "ollama",
+        "seconds": 17.959,
+        "prompt_eval_count": 174,
+        "eval_count": 170
+      },
+      "seconds": 18.378
+    },
+    {
+      "order_id": "ORD-002",
+      "correct": false,
+      "accepted": false,
+      "final_correct": false,
+      "telemetry": {
+        "mode": "ollama",
+        "seconds": 8.165,
+        "prompt_eval_count": 168,
+        "eval_count": 95
+      },
+      "seconds": 8.171
+    },
+    {
+      "order_id": "ORD-003",
+      "correct": true,
+      "accepted": true,
+      "final_correct": true,
+      "telemetry": {
+        "mode": "ollama",
+        "seconds": 8.966,
+        "prompt_eval_count": 175,
+        "eval_count": 91
+      },
+      "seconds": 8.971
+    },
+    {
+      "order_id": "ORD-004",
+      "correct": false,
+      "accepted": false,
+      "final_correct": true,
+      "telemetry": {
+        "mode": "ollama",
+        "seconds": 9.898,
+        "prompt_eval_count": 174,
+        "eval_count": 112
+      },
+      "seconds": 9.902
+    }
+  ]
+}

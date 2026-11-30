@@ -1,0 +1,52 @@
+{
+  "mode": "demo",
+  "cases": 4,
+  "proposal_correct": 4,
+  "final_correct": 4,
+  "rows": [
+    {
+      "order_id": "ORD-001",
+      "correct": true,
+      "accepted": true,
+      "final_correct": true,
+      "telemetry": {
+        "mode": "demo",
+        "seconds": 0.0
+      },
+      "seconds": 0.407
+    },
+    {
+      "order_id": "ORD-002",
+      "correct": true,
+      "accepted": true,
+      "final_correct": true,
+      "telemetry": {
+        "mode": "demo",
+        "seconds": 0.0
+      },
+      "seconds": 0.004
+    },
+    {
+      "order_id": "ORD-003",
+      "correct": true,
+      "accepted": true,
+      "final_correct": true,
+      "telemetry": {
+        "mode": "demo",
+        "seconds": 0.0
+      },
+      "seconds": 0.004
+    },
+    {
+      "order_id": "ORD-004",
+      "correct": true,
+      "accepted": true,
+      "final_correct": true,
+      "telemetry": {
+        "mode": "demo",
+        "seconds": 0.0
+      },
+      "seconds": 0.004
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+streamlit
+pandas
+pytest
+duckdb
+fastapi
+uvicorn
+mcp>=1.9,<2
+langgraph
+pydantic>=2
+httpx
+mlflow
